@@ -1,23 +1,72 @@
 [
  {
-  "title": "EN DIRECT - Real Madrid-Alavés : Mbappé sonne la révolte face aux Basques",
-  "link": "https://www.lefigaro.fr/sports/football/live/liga/2026/2650899/real-madrid-alaves",
-  "excerpt": "Le Real Madrid, deuxième à trois points du FC Barcelone, accueille le Deportivo Alavés, ce samedi, au Santiago Bernabeu avec l’objectif de rester dans le sillage des Blaugranas.",
-  "date": "2026-11-28T22:50:02+01:00",
+  "title": "Ligue 1 : Dembélé et Godts affamés, Wahi sur un nuage, les Dogues dépités, le HAC déplorable… Les tops et flops de la soirée",
+  "link": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-dembele-et-godts-affames-wahi-sur-un-nuage-les-dogues-frustres-le-hac-deplorable-les-tops-et-flops-de-la-soiree-20261128",
+  "excerpt": "DÉCRYPTAGE – Découvrez ce qui a retenu l’attention de la rédaction lors du multiplex de la 12e journée, samedi soir. Une soirée marquée par la victoire du Paris SG face à Lorient (2-0), le succès de…",
+  "date": "2026-11-28T23:45:42+01:00",
   "source": "Le Figaro Sport"
  },
  {
-  "title": "EN DIRECT - Lyon-Toulouse : le LOU va terminer à 13, folle fin de match à venir",
-  "link": "https://www.lefigaro.fr/sports/rugby/live/top-14/2027/952538/lyon-toulouse",
-  "excerpt": "Les Toulousains ont souvent su bâtir leurs jolies saisons régulières sur des doublons réussis, grâce à une jeunesse au rendez-vous, alors que les Lyonnais veulent réintégrer le top 6.",
-  "date": "2026-11-28T22:49:02+01:00",
+  "title": "Lyon-Toulouse : bonne opération du LOU, Saghinadze titanesque, le geste odieux de Richardis… Les tops et les flops",
+  "link": "https://www.lefigaro.fr/sports/rugby/top-14/lyon-toulouse-bonne-operation-du-lou-saghinadze-titanesque-le-geste-odieux-de-richardis-les-tops-et-les-flops-20261128",
+  "excerpt": "DÉCRYPTAGE - Découvrez ce qui a retenu l’attention du Figaro après la victoire du LOU en Top 14 face au Stade Toulousain (35-22), ce samedi, à l’occasion de la 10e journée.",
+  "date": "2026-11-28T23:44:25+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Top 14 : avec une équipe remaniée, le Stade Toulousain s’incline sur la pelouse de Lyon",
+  "link": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-avec-une-equipe-remaniee-le-stade-toulousain-s-incline-sur-la-pelouse-de-lyon-20261128",
+  "excerpt": "Le quadruple champion de France en titre, qui avait dû composer entre les absences des internationaux et les nombreux blessés, s’est incliné ce samedi face au LOU (35-22).",
+  "date": "2026-11-28T23:37:07+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "PSG-Lorient : «On n’a pas été assez tueurs», les regrets du coach de Lorient, Alexandre Dujeux",
+  "link": "https://www.lefigaro.fr/sports/football/ligue-1/psg-lorient-on-n-a-pas-ete-assez-tueurs-les-regrets-du-coach-de-lorient-alexandre-dujeux-20261128",
+  "excerpt": "Le coach des Merlus a fait le point après la défaite à Paris samedi (2-0), lors de la 12e journée de Ligue 1.",
+  "date": "2026-11-28T23:30:16+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Série A : la Lazio sur sa lancée, l’Inter et Thuram brillent",
+  "link": "https://www.lefigaro.fr/sports/football/italie/serie-a-la-lazio-sur-sa-lancee-l-inter-et-thuram-brillent-20261128",
+  "excerpt": "La Lazio poursuit son impressionnante série avec un onzième succès en treize journées face au Torino (2-1). Derrière, l’Inter et Marcus Thuram, auteur d’un doublé, suivent le rythme après leur large…",
+  "date": "2026-11-28T23:24:25+01:00",
   "source": "Le Figaro Sport"
  },
  {
   "title": "Ligue 1 : Le PSG fait le break en tête du classement, Lille au tapis, Nice cartonne",
   "link": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-le-psg-fait-le-break-en-tete-du-classement-lille-au-tapis-nice-cartonne-20261128",
   "excerpt": "Vainqueurs de Lorient, les Parisiens ont creusé l’écart en tête de la L1 samedi, au Parc des Princes. Nice et Le Mans ont également gagné.",
-  "date": "2026-11-28T22:48:27+01:00",
+  "date": "2026-11-28T23:07:38+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Lyon-Toulouse : revivez le succès lyonnais au terme d’un match intense",
+  "link": "https://www.lefigaro.fr/sports/rugby/live/top-14/2027/952538/lyon-toulouse",
+  "excerpt": "Ce samedi soir pour le compte de la 10e journée de Top 14, le LOU a battu le Stade Toulousain (35-22).",
+  "date": "2026-11-28T23:03:22+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Real Madrid-Alavés : revivez la défaite de Mbappé et des Merengue, sanctionnés par les Basques",
+  "link": "https://www.lefigaro.fr/sports/football/live/liga/2026/2650899/real-madrid-alaves",
+  "excerpt": "Le Real Madrid recevait le Deportivo Alavés ce samedi au Santiago-Bernabéu avec l’ambition de rester au contact des Blaugranas. Mais les Merengue ont finalement chuté face aux Basques (1-2)…",
+  "date": "2026-11-28T23:02:55+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Ligue 1 : le carton de Nice, le succès serein du PSG, les déroutes lilloises et havraises… Le résumé du multiplex",
+  "link": "https://www.lefigaro.fr/sports/football/ligue-1/en-direct-multiplex-ligue-1-le-psg-veut-rebondir-au-parc-lille-pour-recoller-au-podium-nice-a-la-relance-20261128",
+  "excerpt": "Le multiplex de la 12e journée de L1, samedi soir, a été marqué par la victoire du Paris SG face à Lorient (2-0), le succès de Strasbourg au Havre (1-3), la défaite surprise de Lille au Mans (2-1) et…",
+  "date": "2026-11-28T23:02:40+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Liga : l’énorme raté du Real Madrid et de Mbappé, qui s’inclinent au Bernabeu contre Alavés",
+  "link": "https://www.lefigaro.fr/sports/football/espagne/liga-l-enorme-rate-du-real-madrid-et-de-mbappe-qui-s-inclinent-au-bernabeu-contre-alaves-20261128",
+  "excerpt": "Avec ce faux pas, le Real est dépassé au classement par l’Atlético Madrid et pourrait laisser filer le FC Barcelone en tête du classement.",
+  "date": "2026-11-28T22:56:33+01:00",
   "source": "Le Figaro Sport"
  },
  {
@@ -28,13 +77,6 @@
   "source": "franceinfo Sports"
  },
  {
-  "title": "EN DIRECT – Ligue 1 : Dembélé guide le PSG, Wahi voit triple, le HAC en perdition… Suivez le multiplex",
-  "link": "https://www.lefigaro.fr/sports/football/ligue-1/en-direct-multiplex-ligue-1-le-psg-veut-rebondir-au-parc-lille-pour-recoller-au-podium-nice-a-la-relance-20261128",
-  "excerpt": "Quatre matches sont au programme du multiplex ce samedi soir : Le Havre-Strasbourg, Le Mans-Lille, Nice-Troyes et Paris SG-Lorient.",
-  "date": "2026-11-28T22:34:02+01:00",
-  "source": "Le Figaro Sport"
- },
- {
   "title": "Vollering et Pogacar sacrés, Seixas et Géry récompensés... Découvrez le palmarès du Vélo d'or 2026",
   "link": "https://www.franceinfo.fr/sports/cyclisme/vollering-et-pogacar-sacres-seixas-et-gery-recompenses-decouvrez-le-palmares-du-velo-d-or-2026_8305077.html#xtor=RSS-3-%5Bsports%5D",
   "excerpt": "La cérémonie du Vélo d'or 2026 s'est déroulée samedi à Monaco et a couronné les deux vainqueurs du Tour de France.",
@@ -42,11 +84,25 @@
   "source": "franceinfo Sports"
  },
  {
+  "title": "Coupe de France: Lannion fait tomber Laval, Grenoble et Pau éliminés, Saint-Étienne signe un carton... les résultats du 8e tour",
+  "link": "https://rmcsport.bfmtv.com/football/coupe-de-france/coupe-de-france-lannion-fait-tomber-laval-grenoble-et-pau-elimines-saint-etienne-signe-un-carton-les-resultats-du-8e-tour_AV-202611280447.html",
+  "excerpt": "Le 8e tour de la Coupe de France se déroule depuis vendredi jusqu'à ce dimanche, avec notamment 33 matchs qui étaient au programme ce samedi. Si la plupart des clubs de Ligue 2 ont assuré, trois…",
+  "date": "2026-11-28T21:52:09+00:00",
+  "source": "RMC Sport"
+ },
+ {
   "title": "Cyclisme : Tadej Pogacar et Demi Vollering remportent le trophée du Vélo d'or 2026",
   "link": "https://www.lefigaro.fr/sports/cyclisme/cyclisme-tadej-pogacar-et-demi-vollering-remportent-le-trophee-du-velo-d-or-2026-20261128",
   "excerpt": "Vainqueurs du Tour de France cet été, le Slovène Tadej Pogacar et la Néerlandaise Demi Vollering ont été récompensés du trophée Vélo d’or, désignant les meilleurs coureurs cyclistes de l’année 2026…",
   "date": "2026-11-28T21:36:57+01:00",
   "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Liège-Bastogne-Liège, Tour de France, Mondiaux... Paul Seixas en dit plus sur son programme en 2027",
+  "link": "https://rmcsport.bfmtv.com/cyclisme/paul-seixas/liege-bastogne-liege-tour-de-france-mondiaux-paul-seixas-en-dit-plus-sur-son-programme-en-2027_AV-202611280442.html",
+  "excerpt": "Sacré rookie de l'année lors de la cérémonie du Vélo d'or 2026 ce samedi, Paul Seixas a dessiné les contours de sa saison 2027, qui sera articulée autour des Mondiaux organisés chez lui en Savoie.",
+  "date": "2026-11-28T21:36:27+00:00",
+  "source": "RMC Sport"
  },
  {
   "title": "Ski alpin : retour repoussé pour Sarrazin, le Super-G de Copper Mountain annulé à cause de la météo",
@@ -308,9 +364,9 @@
   "source": "Sports.fr"
  },
  {
-  "title": "DIRECT. Le Mans-Lille: Mafouta surprend les Dogues juste avant la pause",
+  "title": "Le Mans-Lille: les Manceaux enchainent un deuxième succès de haute volée en Ligue 1",
   "link": "https://rmcsport.bfmtv.com/football/ligue-1/direct-le-mans-lille-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live_LS-202611280330.html",
-  "excerpt": "Trois jours après sa victoire face au Bayern Munich en Ligue des champions, Lille veut effacer la déception de la défaite face à Lyon le week-end dernier face au Mans, qui a renversé l'OM après avoir…",
+  "excerpt": "Une semaine après la superbe victoire des Manceaux face à l'Olympique de Marseille, Le Mans enchaine en venant à bout du LOSC (1-0) ce samedi soir lors de la 12e journée de Ligue 1. Les Dogues…",
   "date": "2026-11-28T17:50:41+00:00",
   "source": "RMC Sport"
  },
@@ -336,7 +392,7 @@
   "source": "Le Figaro Sport"
  },
  {
-  "title": "DIRECT. Real Madrid-Alavés: les Madrilènes poussent pour égaliser mais manquent d'efficacité",
+  "title": "DIRECT. Real Madrid-Alavés: Bellingham exclu, les Madrilènes ont encore un but de retard",
   "link": "https://rmcsport.bfmtv.com/football/liga/direct-real-madrid-alaves-suivez-le-match-de-la-14e-journee-de-liga-avec-kylian-mbappe-en-live_LS-202611280332.html",
   "excerpt": "Sur une série de dix victoires toutes compétitions confondues, le Real Madrid de Kylian Mbappé va tenter de poursuivre sur sa très bonne dynamique ce samedi avec la réception d'Alavés (21h) pour le…",
   "date": "2026-11-28T17:38:12+00:00",
@@ -350,9 +406,9 @@
   "source": "franceinfo Sports"
  },
  {
-  "title": "DIRECT. PSG-Lorient: Mayulu encore décisif, les Parisiens font la course en tête à la pause",
+  "title": "PSG-Lorient: les Parisiens déroulent et creusent l'écart au classement",
   "link": "https://rmcsport.bfmtv.com/football/ligue-1/direct-psg-lorient-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live_LS-202611280292.html",
-  "excerpt": "Tenu en échec par la Roma mercredi en Ligue des champions (2-2), et toujours marqué par la blessure de Désiré Doué, le PSG retrouve la Ligue 1 ce samedi soir avec la réception de Lorient. À suivre à…",
+  "excerpt": "Tenu en échec par la Roma mercredi en Ligue des champions (2-2), le PSG s'est parfaitement rattrapé face à Lorient (2-0). Les Parisiens enchaînent un nouveau succès et confortent leur place de leader.",
   "date": "2026-11-28T17:30:13+00:00",
   "source": "RMC Sport"
  },
@@ -2742,61 +2798,5 @@
   "excerpt": "Le coach du Levski Sofia s’est exprimé sur les incidents ayant eu lieu avant la rencontre entre l’Olympique de Marseille et l’équipe bulgare.",
   "date": "2026-11-26T21:52:38+01:00",
   "source": "Le Figaro Sport"
- },
- {
-  "title": "Euro 2027: Gros tirage pour les Bleuets",
-  "link": "https://www.sports.fr/football/euro-2027-gros-tirage-pour-les-bleuets-1066324.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-  "excerpt": "L’équipe de France Espoirs a hérité d’un groupe des plus relevés ce jeudi lors du tirage au sort de la phase de groupes de l’Euro 2027.",
-  "date": "2026-11-26T21:48:36+00:00",
-  "source": "Sports.fr"
- },
- {
-  "title": "\"Si on abandonnait l'Ukraine, on mettrait en péril notre sécurité à court ou moyen terme\", affirme Emmanuel Macron",
-  "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/si-on-abandonnait-l-ukraine-on-mettrait-en-peril-notre-securite-a-court-ou-moyen-terme-affirme-emmanuel-macron_8302044.html#xtor=RSS-3-%5Bsports%5D",
-  "excerpt": "Cette prise de parole intervient alors que la veille, Teddy Riner, candidat surprise à l'élection présidentielle, a affirmé, à propos du conflit : \"Je ne comprends pas qu'on envoie des troupes en…",
-  "date": "2026-11-26T21:36:36+01:00",
-  "source": "franceinfo Sports"
- },
- {
-  "title": "Coupe de France, le dossier des droits TV se complique sérieusement",
-  "link": "https://www.sports.fr/football/coupe-de-france-le-dossier-des-droits-tv-se-complique-serieusement-1066325.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-  "excerpt": "La Fédération française de football et France Télévisions ne sont toujours pas parvenues à s'entendre sur la diffusion en clair de la Coupe de France.",
-  "date": "2026-11-26T21:35:17+00:00",
-  "source": "Sports.fr"
- },
- {
-  "title": "Ligue Conférence : Folarin Balogun délivre l’AS Monaco en Écosse",
-  "link": "https://www.lefigaro.fr/sports/football/ligue-conference-folarin-balogun-delivre-l-as-monaco-en-ecosse-20261126",
-  "excerpt": "L’AS Monaco s’est imposée dans le temps additionnel face aux Hearts of Midlothian, ce jeudi, lors de la 4e journée de Ligue Conférence.",
-  "date": "2026-11-26T21:34:12+01:00",
-  "source": "Le Figaro Sport"
- },
- {
-  "title": "OM-Levski Sofia: des supporters blessés et évacués à l'hôpital, le lourd bilan de la bagarre au Vélodrome",
-  "link": "https://rmcsport.bfmtv.com/football/europa-league/om-levski-sofia-des-supporters-blesses-et-evacues-a-l-hopital-le-lourd-bilan-de-la-bagarre-au-velodrome_AV-202611261015.html",
-  "excerpt": "Une rixe a éclaté dans les tribunes du Vélodrome avant le match OM-Levski Sofia, jeudi soir lors de la 5e journée de Ligue Europa (1-0). Après le match, les autorités ont communiqué un lourd bilan.",
-  "date": "2026-11-26T21:30:12+00:00",
-  "source": "RMC Sport"
- },
- {
-  "title": "Handball (F) : la France lourdement battue en Allemagne avant l'Euro",
-  "link": "https://www.lefigaro.fr/sports/handball/handball-f-la-france-lourdement-battue-en-allemagne-avant-l-euro-20261126",
-  "excerpt": "Les Bleues sont tombées de haut ce jeudi soir face à l’Allemagne, à moins de dix jours de l’Euro.",
-  "date": "2026-11-26T21:26:32+01:00",
-  "source": "Le Figaro Sport"
- },
- {
-  "title": "Une banderole pro-palestinienne déployée durant le match de Ligue Europa entre Besiktas et Hapoel Beer-Sheva provoque des remous diplomatiques",
-  "link": "https://www.franceinfo.fr/sports/foot/ligue-europa/une-banderole-pro-palestinienne-deployee-durant-le-match-de-ligue-europa-entre-besiktas-et-hapoel-beer-sheva-provoque-des-remous-diplomatiques_8302029.html#xtor=RSS-3-%5Bsports%5D",
-  "excerpt": "La banderole, affichée en tribunes par les supporters turcs de Besiktas, a déclenché des heurts en tribunes, et conduit les ministres des Affaires étrangères truc et géorgien, où se tenait le match…",
-  "date": "2026-11-26T21:24:00+01:00",
-  "source": "franceinfo Sports"
- },
- {
-  "title": "Les Bleues battues par l’Allemagne",
-  "link": "https://www.sports.fr/handball/les-bleues-battues-par-lallemagne-1066327.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-  "excerpt": "Jeudi soir à Stuttgart, les Bleues, fantomatiques en première mi-temps, se sont nettement inclinées face à l'Allemagne (32-27), vice-championne du monde, dans l'avant-dernier match de préparation des…",
-  "date": "2026-11-26T21:19:28+00:00",
-  "source": "Sports.fr"
  }
 ]
