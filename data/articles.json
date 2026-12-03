@@ -1,5 +1,61 @@
 [
  {
+  "title": "NBA : Wembanyama se fâche et renverse Toronto avec les Spurs",
+  "link": "https://www.lefigaro.fr/sports/basket/nba/nba-wembanyama-se-fache-et-renverse-toronto-avec-les-spurs-20261203",
+  "excerpt": "Absent lors de la défaite face à Milwaukee, le Français a signé un retour fracassant sur le parquet avec 34 points et 11 rebonds pour mener son équipe à la victoire face à Toronto.",
+  "date": "2026-12-03T08:15:54+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Top 14 : lutte pour le maintien, changements d’entraîneur, attaque en berne… Rien ne va plus pour les irréductibles Castrais",
+  "link": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-lutte-pour-le-maintien-changements-d-entraineur-attaque-en-berne-rien-ne-va-plus-pour-les-irreductibles-castrais-20261203",
+  "excerpt": "Castres, déjà sur une mauvaise pente ces dernières saisons, est engagé dans une lutte à trois pour le maintien, avec Perpignan et Vannes. Opération commando décrétée.",
+  "date": "2026-12-03T07:55:00+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "«Avec de tels montants dépensés, il y avait mieux à faire» : le crash brutal du LIV Golf, le circuit dissident qui a déjà fermé ses portes",
+  "link": "https://www.lefigaro.fr/sports/autres-sports/avec-de-tels-montants-depenses-il-y-avait-mieux-a-faire-le-crash-brutal-du-liv-golf-le-circuit-dissident-qui-a-deja-ferme-ses-portes-20261203",
+  "excerpt": "RÉCIT - Créé en 2022, le nouveau circuit financé par l’Arabie saoudite a récemment annoncé sa dissolution. Autopsie d’une chute violente et de ses conséquences sur le golf mondial.",
+  "date": "2026-12-03T07:45:00+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "«Un lâche», «ego surdimensionné», «capitaine Chocapic» : la diatribe de Booba à l’encontre de Kylian Mbappé",
+  "link": "https://www.lefigaro.fr/sports/football/un-lache-ego-surdimensionne-capitaine-chocapic-la-diatribe-de-booba-a-l-encontre-de-kylian-mbappe-20261202",
+  "excerpt": "LE SCAN SPORT - Invité de l’émission « Rothen s’enflamme » ce mercredi sur RMC, le rappeur français a tenu des propos virulents au sujet de la superstar madrilène.",
+  "date": "2026-12-03T07:26:38+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Très lourdes accusations contre Kylian Mbappé",
+  "link": "https://www.sports.fr/football/equipe-de-france/tres-lourdes-accusations-contre-kylian-mbappe-2-1068144.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+  "excerpt": "Invité de « Rothen s’enflamme » sur RMC, Booba s'en est violemment pris à Kylian Mbappé, dénonçant l'ego, le manque de leadership et le reniement supposé des origines algériennes du capitaine des…",
+  "date": "2026-12-03T07:15:50+00:00",
+  "source": "Sports.fr"
+ },
+ {
+  "title": "Rencontre secrète et bourde avec Todt, mort tragique de Simoncelli, Jordan le «kéké»… Les meilleurs passages de l’autobiographie de Valentino Rossi",
+  "link": "https://www.lefigaro.fr/sports/moto/rencontre-secrete-et-bourde-avec-todt-mort-tragique-de-simoncelli-jordan-le-keke-les-meilleurs-passages-de-l-autobiographie-de-valentino-rossi-20261203",
+  "excerpt": "Le Figaro a lu Mon histoire (Marabout), le récit événement de la vie du nonuple champion du monde moto Valentino Rossi. Morceaux choisis.",
+  "date": "2026-12-03T07:00:00+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Lourde sanction à venir pour plusieurs cadres du XV de France !",
+  "link": "https://www.sports.fr/rugby/6-nations/lourde-sanction-a-venir-pour-plusieurs-cadres-du-xv-de-france-1068142.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+  "excerpt": "Sujet à la limite des neuf feuilles de match par saison négociée avec la Ligue, Fabien Galthié devra composer sans quatorze cadres durant une partie du Tournoi des Six Nations 2027.",
+  "date": "2026-12-03T06:48:01+00:00",
+  "source": "Sports.fr"
+ },
+ {
+  "title": "Les Sud-Africains avaient déjà célébré leur victoire !",
+  "link": "https://www.sports.fr/rugby/xv-de-france/les-sud-africains-avaient-deja-celebre-leur-victoire-1068139.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+  "excerpt": "À Twickenham, l’exultation trop précoce des Springboks s’est heurtée au sursaut des Bleus, laissant Jefferson Poirot aux premières loges d’un renversement aussi cruel qu’inoubliable.",
+  "date": "2026-12-03T06:15:41+00:00",
+  "source": "Sports.fr"
+ },
+ {
   "title": "Mondiaux de natation en petit bassin : Léon Marchand s’offre un nouveau record de France sur 200 m papillon",
   "link": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-leon-marchand-s-offre-un-nouveau-record-de-france-sur-200-m-papillon-20261203",
   "excerpt": "Pour ses premiers Mondiaux en petit bassin, le nageur français a battu jeudi le record de France du 200 m papillon, détenu depuis 2002 par Franck Esposito.",
@@ -12,6 +68,13 @@
   "excerpt": "Depuis l'annonce de sa candidature à l'élection présidentielle, le champion de judo enchaîne les accrocs. Au-delà de ses démêlés avec le fisc, notre enquête révèle que des sociétés de Teddy Riner ont…",
   "date": "2026-12-03T06:00:03+01:00",
   "source": "franceinfo Sports"
+ },
+ {
+  "title": "Florent Manaudou et Elsa Bois, l’annonce fracassante",
+  "link": "https://www.sports.fr/people/florent-manaudou-et-elsa-bois-lannonce-fracassante-1068136.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+  "excerpt": "Après des mois de discrétion depuis leur rencontre sur le parquet de Danse avec les stars en 2025, Florent Manaudou et Elsa Bois semblent prêts à franchir une nouvelle étape. Cap sur le mariage ?",
+  "date": "2026-12-03T05:45:29+00:00",
+  "source": "Sports.fr"
  },
  {
   "title": "Wembanyama et les Spurs déjà fatigués ?",
@@ -235,13 +298,6 @@
   "link": "https://video.lefigaro.fr/figaro/sports/le-rappeur-booba-s-en-prend-verbalement-a-kylian-mbappe-20261202",
   "excerpt": "Booba en remet une couche. Après plusieurs attaques à l’encontre de Kylian Mbappé depuis 2024, le rappeur originaire des Hauts-de-Seine s’est livré à une diatribe ce mercredi 2 décembre dans…",
   "date": "2026-12-02T20:11:40+01:00",
-  "source": "Le Figaro Sport"
- },
- {
-  "title": "«Un lâche», «ego surdimensionné», «capitaine Chocapic» : la diatribe de Booba à l’encontre de Kylian Mbappé",
-  "link": "https://www.lefigaro.fr/sports/football/un-lache-ego-surdimensionne-capitaine-chocapic-la-diatribe-de-booba-a-l-encontre-de-kylian-mbappe-20261202",
-  "excerpt": "LE SCAN SPORT - Invité de l’émission Rothen s’enflamme ce mercredi sur RMC, le rappeur français a tenu des mots virulents au sujet de la superstar madrilène.",
-  "date": "2026-12-02T20:11:27+01:00",
   "source": "Le Figaro Sport"
  },
  {
@@ -2170,9 +2226,9 @@
   "source": "Sports.fr"
  },
  {
-  "title": "DIRECT. Mondiaux de natation à Pékin (petit bassin): chou blanc pour les Français ce mercredi",
+  "title": "DIRECT. Mondiaux de natation à Pékin (petit bassin): pas de médaille pour Gastaldello, ni Grousset, deux autres Français en finale",
   "link": "https://rmcsport.bfmtv.com/natation/direct-mondiaux-de-natation-petit-bassin-suivez-les-epreuves-du-mardi-1er-decembre-avec-la-premiere-finale-de-leon-marchand_LN-202612010207.html",
-  "excerpt": "Au lendemain du titre et du record du monde de Léon Marchand sur le 200m 4 nages, aucun des quatre Français engagés en finale des championnats du monde de natation en petit bassin à Pékin (Chine)…",
+  "excerpt": "Au lendemain du titre et du record du monde de Léon Marchand sur le 200m 4 nages, les Championnats du monde de natation en petit bassin à Pékin (Chine) se poursuivent ce mercredi avec quatre…",
   "date": "2026-12-01T06:49:34+00:00",
   "source": "RMC Sport"
  },
@@ -2742,61 +2798,5 @@
   "excerpt": "Avec potentiellement six épreuves – quatre en individuel et deux relais – à son programme du côté de Pékin, voici comment suivre au mieux les exploits du quadruple champion olympique de Paris 2024.",
   "date": "2026-11-30T15:27:32+01:00",
   "source": "Le Figaro Sport"
- },
- {
-  "title": "France-Afrique du Sud: Un problème avec les commentateurs de TF1 ?",
-  "link": "https://www.sports.fr/rugby/championnat-des-nations/france-afrique-du-sud-un-probleme-avec-les-commentateurs-de-tf1-1067430.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-  "excerpt": "Si le XV de France a réuni un large public lors de sa victoire contre l'Afrique du Sud en finale du Championnat des nations, les commentateurs de TF1 ont encore essuyé leur lot de critiques. Et…",
-  "date": "2026-11-30T15:27:12+00:00",
-  "source": "Sports.fr"
- },
- {
-  "title": "OM-Levski Sofia : le parquet bulgare ouvre une enquête pour tentatives de meurtre après les violences à Marseille",
-  "link": "https://www.lefigaro.fr/international/om-levski-sofia-le-parquet-bulgare-ouvre-une-enquete-pour-tentatives-de-meurtre-apres-les-violences-a-marseille-20261130",
-  "excerpt": "Au total, onze ressortissants bulgares ont été blessés, dont six ont été transportés à l’hôpital, selon le ministère bulgare des Affaires étrangères.",
-  "date": "2026-11-30T15:18:55+01:00",
-  "source": "Le Figaro Sport"
- },
- {
-  "title": "Mondiaux de natation en petit bassin : pour Léon Marchand, un défi (parfaitement) à sa taille",
-  "link": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-pour-leon-marchand-un-defi-parfaitement-a-sa-taille-20261130",
-  "excerpt": "ANALYSE - Le quadruple champion olympique de Paris 2024 s’apprête, à Pékin, à disputer pour la première fois une compétition majeure sur un bassin de 25m. Avec pour objectif une nouvelle razzia d’or…",
-  "date": "2026-11-30T15:11:33+01:00",
-  "source": "Le Figaro Sport"
- },
- {
-  "title": "Mercato: Ibrahim Maza, signature confirmée !",
-  "link": "https://www.sports.fr/football/mercato-ibrahim-maza-signature-confirmee-1067424.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-  "excerpt": "Comme attendu depuis plusieurs jours, Ibrahim Maza a prolongé son contrat avec le Bayer Leverkusen.",
-  "date": "2026-11-30T15:10:23+00:00",
-  "source": "Sports.fr"
- },
- {
-  "title": "Les Français trop chambreurs face aux Boks? \"Moi je leur aurais tiré la langue\", s'amuse Moscato",
-  "link": "https://rmcsport.bfmtv.com/rugby/championnat-des-nations/les-francais-trop-chambreurs-face-aux-boks-moi-je-leur-aurais-tire-la-langue-s-amuse-moscato_AV-202611300566.html",
-  "excerpt": "Pour Vincent Moscato, les Bleus auraient pu chambrer davantage les Sud-Africains après leur victoire en finale du Championnat des nations, dimanche à Twickenham.",
-  "date": "2026-11-30T15:07:57+00:00",
-  "source": "RMC Sport"
- },
- {
-  "title": "Ski de bosses: \"Alpes 2030? Un objectif que j’avais envie de poser\", confie Perrine Laffont",
-  "link": "https://rmcsport.bfmtv.com/sports-d-hiver/ski-de-bosses-alpes-2030-un-objectif-que-j-avais-envie-de-poser-confie-perrine-laffont_AV-202611300562.html",
-  "excerpt": "Médaillée d’or en 2018 en ski de bosses, en bronze à Milan-Cortina 2026, Perrine Laffont repart pour un cycle de quatre ans avec Alpes 2030 dans le viseur. Ce seront les cinquièmes Jeux olympiques…",
-  "date": "2026-11-30T15:03:12+00:00",
-  "source": "RMC Sport"
- },
- {
-  "title": "\"Passer n°1 mondial envoie un message, mais on n'est pas champions du monde\", tempère Thomas Ramos",
-  "link": "https://www.franceinfo.fr/sports/rugby/passer-n-1-mondial-envoie-un-message-mais-on-n-est-pas-champions-du-monde-tempere-thomas-ramos_8307018.html#xtor=RSS-3-%5Bsports%5D",
-  "excerpt": "L'arrière et buteur du XV de France savoure la victoire des siens en finale du Championnat des nations dimanche, face à l'Afrique du Sud. Mais s'il s'agit d'un premier titre de cette ampleur pour les…",
-  "date": "2026-11-30T15:02:35+01:00",
-  "source": "franceinfo Sports"
- },
- {
-  "title": "\"Tu n’as pas le courage de le faire\", pourquoi Hugo Duro a fait un bras d’honneur à son entraîneur après son but lors de Valence-Osasuna",
-  "link": "https://rmcsport.bfmtv.com/football/liga/tu-n-as-pas-le-courage-de-le-faire-pourquoi-hugo-duro-a-fait-un-bras-d-honneur-a-son-entraineur-apres-son-but-lors-de-valence-osasuna_AV-202611300553.html",
-  "excerpt": "Hugo Duro s’est fait remarquer dimanche en Liga lors du match nul entre Valence et Osasuna (1-1). L’attaquant espagnol a célébré son but de la tête en courant faire un bras d’honneur à son coach…",
-  "date": "2026-11-30T14:54:39+00:00",
-  "source": "RMC Sport"
  }
 ]
