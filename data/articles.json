@@ -1,10 +1,38 @@
 [
  {
-  "title": "EN DIRECT – Toulouse-Racing 92 : Ramos face à son futur club, les champions de France ne perdent pas de temps à Ernest-Wallon",
+  "title": "EN DIRECT – Toulouse-Racing 92 : Ramos face à son futur club, les Franciliens se relancent à Ernest-Wallon",
   "link": "https://www.lefigaro.fr/sports/rugby/live/top-14/2027/952547/toulouse-racing",
   "excerpt": "Leader du classement, le Stade Toulousain reçoit le Racing, 11e, ce samedi (14h30), pour le compte de la 11e journée du Top 14.",
-  "date": "2026-12-05T15:12:03+01:00",
+  "date": "2026-12-05T15:53:03+01:00",
   "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Biathlon : Éric Perrot remporte la poursuite de Hochfilzen, Émilien Claude au pied du podium",
+  "link": "https://www.lefigaro.fr/sports/sports-d-hiver/biathlon-eric-perrot-remporte-la-poursuite-de-hochfilzen-emilien-claude-au-pied-du-podium-20261205",
+  "excerpt": "Le Français Éric Perrot s’est imposé ce samedi sur la poursuite de Hochfilzen. Son compatriote Émilien Claude termine lui 4e.",
+  "date": "2026-12-05T15:52:12+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Premier League : après une manifestation de supporters, le coup d’envoi de Manchester United-Coventry «reporté»",
+  "link": "https://www.lefigaro.fr/sports/football/angleterre/premier-league-apres-une-manifestation-de-supporters-le-coup-d-envoi-de-manchester-united-coventry-reporte-20261205",
+  "excerpt": "Le coup d’envoi du match samedi de Premier League entre Manchester United et Coventry a été «retardé» en raison des supporters mancuniens empêchant leurs joueurs de se rendre au stade.",
+  "date": "2026-12-05T15:46:12+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Premier League : Barcola expulsé, Liverpool sombre à Chelsea",
+  "link": "https://www.lefigaro.fr/sports/football/angleterre/premier-league-barcola-expulse-liverpool-sombre-a-chelsea-20261205",
+  "excerpt": "Chelsea a réalisé une prestation de très haut niveau samedi à domicile contre Liverpool (3-0), largement dominé en première période et plombé en seconde par l’expulsion de son attaquant français…",
+  "date": "2026-12-05T15:41:36+01:00",
+  "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Le coup d'envoi de Manchester United-Coventry reporté après une manifestation de supporters ayant bloqué la route du bus mancunien",
+  "link": "https://www.franceinfo.fr/sports/foot/manchester-united/le-coup-d-envoi-de-manchester-united-coventry-reporte-apres-une-manifestation-de-supporters-ayant-bloque-la-route-du-bus-mancunien_8316249.html#xtor=RSS-3-%5Bsports%5D",
+  "excerpt": "Avant-derniers de Premier League et actuellement relégables, les Red Devils font face à de vives contestations.",
+  "date": "2026-12-05T15:24:56+01:00",
+  "source": "franceinfo Sports"
  },
  {
   "title": "Eric Perrot remporte à Hochfilzen la première poursuite de la saison en Coupe du monde de biathlon",
@@ -21,11 +49,46 @@
   "source": "Le Figaro Sport"
  },
  {
+  "title": "Marathon de Valence: Yohan Durand tire sa révérence, Étienne Daguinos vise un gros chrono pour sa première",
+  "link": "https://rmcsport.bfmtv.com/rmc-running/marathon-de-valence-yohan-durand-tire-sa-reverence-etienne-daguinos-vise-un-gros-chrono-pour-sa-premiere_AV-202612050307.html",
+  "excerpt": "Quelque 36.000 coureurs venus du monde entier s'apprêtent à participer à la 46e édition du marathon de Valence ce dimanche. Parmi eux, Yohan Durand et Étienne Daguinos s'avancent avec deux enjeux…",
+  "date": "2026-12-05T14:50:52+00:00",
+  "source": "RMC Sport"
+ },
+ {
+  "title": "Hochfilzen: Eric Perrot ne loupe pas la cible",
+  "link": "https://www.sports.fr/ski/biathlon-ski/hochfilzen-eric-perrot-ne-loupe-pas-la-cible-1068788.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+  "excerpt": "Grâce notamment à un tir debout parfait, Eric Perrot est allé chercher une deuxième victoire cette saison lors de la poursuite de Hochfilzen devant Sturla Holm Laegreid. Emilien Claude termine au…",
+  "date": "2026-12-05T14:45:26+00:00",
+  "source": "Sports.fr"
+ },
+ {
+  "title": "Supporters masqués, joueurs bloqués au centre d'entraînement, tensions avec la police: Manchester United-Coventry officiellement retardé",
+  "link": "https://rmcsport.bfmtv.com/football/premier-league/supporters-masques-joueurs-bloques-au-centre-d-entrainement-manchester-united-coventry-officiellement-retarde_AV-202612050303.html",
+  "excerpt": "Le coup d'envoi du match de championnat entre Manchester United et Coventry, initialement prévu ce samedi à 16h, est décalé après que des supporters des Red Devils ont empêché l'équipe de se rendre…",
+  "date": "2026-12-05T14:43:28+00:00",
+  "source": "RMC Sport"
+ },
+ {
+  "title": "WTA: Cette joueuse annule son départ à la retraite",
+  "link": "https://www.sports.fr/tennis/wta-cette-joueuse-annule-son-depart-a-la-retraite-1068805.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+  "excerpt": "Alors qu'elle avait prévu de prendre sa retraite à la fin de la saison 2026, la Roumaine Sorana Cirstea (36 ans) a finalement décidé de continuer sa carrière, après avoir réussi l'un de ses…",
+  "date": "2026-12-05T14:39:42+00:00",
+  "source": "Sports.fr"
+ },
+ {
   "title": "Formule 1 : la McLaren de Lando Norris de nouveau la plus rapide aux essais 3 à Abou Dhabi",
   "link": "https://www.lefigaro.fr/flash-actu/formule-1-la-mclaren-de-lando-norris-de-nouveau-la-plus-rapide-aux-essais-3-a-abou-dhabi-20261205",
   "excerpt": "Le Britannique a été le plus rapide de deux des trois séances d’essais libres du dernier grand prix de la saison.",
   "date": "2026-12-05T14:32:11+01:00",
   "source": "Le Figaro Sport"
+ },
+ {
+  "title": "Premier League: Liverpool coule à Chelsea, Barcola voit rouge",
+  "link": "https://www.sports.fr/football/premier-league-chelsea-liverpool-en-direct-1068750.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+  "excerpt": "Chelsea a étouffé Liverpool ce samedi (3-0, 14e journée de Premier League). Bradley Barcola a reçu deux jaunes avant d'être expulsé.",
+  "date": "2026-12-05T14:28:23+00:00",
+  "source": "Sports.fr"
  },
  {
   "title": "Avec ses trois titres mondiaux en petit bassin, assortis de quatre records du monde, Léon Marchand est-il le sportif français de l'année ?",
@@ -294,7 +357,7 @@
   "source": "Sports.fr"
  },
  {
-  "title": "DIRECT. Formule 1: suivez en live les qualifications du Grand Prix d'Abu Dhabi",
+  "title": "DIRECT. Formule 1: Hadjar dans la course à la pole, suivez en live les qualifications du Grand Prix d'Abu Dhabi",
   "link": "https://rmcsport.bfmtv.com/auto-moto/f1/direct-formule-1-suivez-en-live-les-qualifications-du-grand-prix-d-abu-dhabi_LN-202612050231.html",
   "excerpt": "Dernier rendez-vous de la saison, le GP d'Abu Dhabi se dispute ce week-end. Les qualifications sont à suivre en direct commenté sur RMC Sport, à partir de 15h.",
   "date": "2026-12-05T10:46:35+00:00",
@@ -322,9 +385,9 @@
   "source": "Le Figaro Sport"
  },
  {
-  "title": "DIRECT. Chelsea-Liverpool: les Blues sont toujours en tête, match cauchemardesque pour Barcola",
+  "title": "Chelsea-Liverpool: les Blues infligent une correction aux Reds, Barcola exclu",
   "link": "https://rmcsport.bfmtv.com/football/premier-league/direct-chelsea-liverpool-suivez-en-live-le-match-de-la-14e-journee-de-premier-league_LS-202612050220.html",
-  "excerpt": "Branché sur courant alternatif depuis le début de la saison, le Chelsea de Xabi Alonso accueille ce samedi une équipe de Liverpool en confiance. Le coup d'envoi sera donné à 13h30 pour ce match entre…",
+  "excerpt": "Loin d'être favoris avant la rencontre, les Blues de Chelsea ont fait mentir les pronostics en infligeant une claque à Liverpool cet après-midi (3-0). Dominateurs de bout en bout, les hommes de Xabi…",
   "date": "2026-12-05T10:16:16+00:00",
   "source": "RMC Sport"
  },
@@ -427,9 +490,9 @@
   "source": "Le Figaro Sport"
  },
  {
-  "title": "DIRECT. Biathlon (Hochfilzen): comme Julia Simon, Éric Perrot éteint la concurrence sur la poursuite",
+  "title": "Biathlon (Hochfilzen): comme Julia Simon, Éric Perrot éteint la concurrence sur la poursuite",
   "link": "https://rmcsport.bfmtv.com/sports-d-hiver/biathlon/direct-biathlon-hochfilzen-suivez-les-poursuites-hommes-et-femmes-de-la-coupe-du-monde-en-live_LN-202612050192.html",
-  "excerpt": "Au lendemain des victoires d'Einar Hedegart et de Lisa Vittozzi lors des sprints de l'étape de Coupe du monde de biathlon d'Hochfilzen (Autriche), place aux poursuites ce samedi. C'est à suivre en…",
+  "excerpt": "Au lendemain des victoires d'Einar Hedegart et de Lisa Vittozzi lors des sprints de l'étape de Coupe du monde de biathlon d'Hochfilzen (Autriche), ce sont les Français Julia Simon et Éric Perrot qui…",
   "date": "2026-12-05T08:48:56+00:00",
   "source": "RMC Sport"
  },
@@ -2382,7 +2445,7 @@
  {
   "title": "Le maître du temps: l'impressionnante liste de tous les records détenus par Léon Marchand",
   "link": "https://rmcsport.bfmtv.com/natation/le-maitre-du-temps-l-impressionnante-liste-de-tous-les-records-detenus-par-leon-marchand_AV-202612030571.html",
-  "excerpt": "Léon Marchand a décroché une nouvelle médaille d'or et battu un nouveau record du monde ce jeudi aux Mondiaux de natation en petit bassin à Pékin (Chine), sur le 200m papillon. Le dernier d'une…",
+  "excerpt": "Léon Marchand a décroché son troisième titre (en autant de courses individuelles) et battu un quatrième record du monde aux Mondiaux de natation en petit bassin à Pékin (Chine) ce samedi, en…",
   "date": "2026-12-03T14:16:35+00:00",
   "source": "RMC Sport"
  },
@@ -2734,69 +2797,6 @@
   "link": "https://rmcsport.bfmtv.com/football/un-club-historique-au-tapis-ancienne-propriete-de-john-textor-botafogo-relegue-en-d2-bresilienne_AV-202612030412.html",
   "excerpt": "Deux ans après son sacre en Copa Libertadores, l'équivalent de la Ligue des champions sud-américaine, Botafogo est relégué en deuxième division brésilienne après sa défaite 4-0 face au Santos de…",
   "date": "2026-12-03T10:21:37+00:00",
-  "source": "RMC Sport"
- },
- {
-  "title": "Droits TV: quand connaîtra-t-on le nom du prochain diffuseur de la Ligue 1?",
-  "link": "https://rmcsport.bfmtv.com/droits-tv/droits-tv-quand-connaitra-t-on-le-nom-du-prochain-diffuseur-de-la-ligue-1_AV-202612030410.html",
-  "excerpt": "L’appel d’offres pour les droits de diffusion de la Ligue 1 sur la période 2027-2032 s’achève ce jeudi. Si le dénouement semble proche, le nom du prochain diffuseur du championnat de France ne sera…",
-  "date": "2026-12-03T10:19:25+00:00",
-  "source": "RMC Sport"
- },
- {
-  "title": "Grande nouvelle en vue pour le XV de France !",
-  "link": "https://www.sports.fr/rugby/championnat-des-nations/grande-nouvelle-en-vue-pour-le-xv-de-france-1068122.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-  "excerpt": "Tout juste sacré face à l’Afrique du Sud à Twickenham, le XV de France pourrait défendre sa couronne à domicile en 2028. Paris et Saint-Denis tiennent la corde pour accueillir le week-end final.",
-  "date": "2026-12-03T10:15:47+00:00",
-  "source": "Sports.fr"
- },
- {
-  "title": "Plus de 20 kilomètres modifiés, la Rive gauche au programme, le bois de Vincennes abandonné... Le nouveau parcours du marathon de Paris a été dévoilé",
-  "link": "https://www.franceinfo.fr/sports/athletisme/marathon/plus-de-20-kilometres-modifies-la-rive-gauche-au-programme-le-bois-de-vincennes-abandonne-le-nouveau-parcours-du-marathon-de-paris-a-ete-devoile_8311284.html#xtor=RSS-3-%5Bsports%5D",
-  "excerpt": "Les organisateurs du marathon de Paris ont révélé, jeudi, le tracé de la course, qui garde un dénivelé total assez similaire à celui des années précédentes.",
-  "date": "2026-12-03T10:13:41+01:00",
-  "source": "franceinfo Sports"
- },
- {
-  "title": "\"Un nouveau péroné, un ligament à sa place\", Louis Bielle-Biarrey révèle la durée de son absence après son opération",
-  "link": "https://rmcsport.bfmtv.com/rugby/xv-de-france/un-nouveau-perone-un-ligament-a-sa-place-louis-bielle-biarrey-revele-la-duree-de-son-absence-apres-son-operation_AV-202612030406.html",
-  "excerpt": "Louis Bielle-Biarrey a publié un message sur Instagram ce jeudi au lendemain de son opération d'une fracture du péroné qui s'est \"déroulée à merveille\". Il annonce une longue absence à venir.",
-  "date": "2026-12-03T10:13:41+00:00",
-  "source": "RMC Sport"
- },
- {
-  "title": "\"Finalement\", le soulagement de Bradley Barcola après son premier but avec Liverpool en Premier League",
-  "link": "https://rmcsport.bfmtv.com/football/premier-league/finalement-le-soulagement-de-bradley-barcola-apres-son-premier-but-avec-liverpool-en-premier-league_AV-202612030394.html",
-  "excerpt": "Bradley Barcola a inscrit son premier but en Premier League avec Liverpool, mercredi en offrant la victoire à son équipe au bout du temps additionnel. Un gros soulagement pour l'attaquant français…",
-  "date": "2026-12-03T09:57:47+00:00",
-  "source": "RMC Sport"
- },
- {
-  "title": "Foot : Achraf Hakimi élu meilleur joueur africain une nouvelle fois",
-  "link": "https://www.lefigaro.fr/sports/football/foot-achraf-hakimi-elu-meilleur-joueur-africain-une-nouvelle-fois-20261203",
-  "excerpt": "Le latéral marocain du Paris SG a été désigné mercredi meilleur joueur africain de l’année, comme en 2025.",
-  "date": "2026-12-03T09:52:22+01:00",
-  "source": "Le Figaro Sport"
- },
- {
-  "title": "Michael Schumacher, le gros mensonge",
-  "link": "https://www.sports.fr/auto-moto/f1/michael-schumacher-le-gros-mensonge-1068120.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-  "excerpt": "Au sommet de sa gloire avec Ferrari en 2004, Michael Schumacher s’est offert en secret la rivale absolue de Maranello : une Porsche Carrera GT. Ce bolide mythique passera aux enchères en janvier.",
-  "date": "2026-12-03T09:20:39+00:00",
-  "source": "Sports.fr"
- },
- {
-  "title": "Natation : «On a été battus par Dieu !», étincelant aux Mondiaux, Marchand a fait tomber un record de France datant de 24 ans",
-  "link": "https://www.lefigaro.fr/sports/autres-sports/natation-on-a-ete-battus-par-dieu-etincelant-aux-mondiaux-marchand-a-fait-tomber-un-record-de-france-datant-de-24-ans-20261203",
-  "excerpt": "Le Français a effacé des tablettes le temps de Franck Esposito sur le 200m papillon qui avait été établi… en 2002 !",
-  "date": "2026-12-03T09:08:56+01:00",
-  "source": "Le Figaro Sport"
- },
- {
-  "title": "Marathon de Paris 2027: tracé \"urbain\", \"mur de Passy\"... Le parcours est-il plus dur que les années précédentes?",
-  "link": "https://rmcsport.bfmtv.com/rmc-running/marathon-de-paris-2027-trace-urbain-mur-de-passy-le-parcours-est-il-plus-dur-que-les-annees-precedentes_AV-202612030355.html",
-  "excerpt": "Le parcours du Asics Marathon de Paris 2027 a été dévoilé ce jeudi. Avec 23 nouveaux kilomètres au programme, le tracé sera plus \"urbain\" pour que l'événement soit encore plus \"populaire et festif\"…",
-  "date": "2026-12-03T09:08:30+00:00",
   "source": "RMC Sport"
  }
 ]
